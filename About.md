@@ -1,6 +1,6 @@
-# GOLMI - General Objects in Language-driven Manipulation Interfaces
+# Golmi - General Objects in Language-driven Manipulation Interfaces
 
-*GOLMI* is a framework for creating abstract representations and interfaces to  *object manipulation* tasks.
+*Golmi* is a framework for creating abstract representations and interfaces to  *object manipulation* tasks.
 It is built on Flask and Flask-SocketIO. 
 
 #### Example Usages
