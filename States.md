@@ -31,6 +31,7 @@ The following is an example state in json format, including one gripper and two 
 }
 ```
 
+# Object and gripper properties
 The table below provides details on the object / gripper properties:
 
 | Object class | key | default | description |
