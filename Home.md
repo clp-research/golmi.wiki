@@ -1,1 +1,1 @@
-Welcome to the GOLMI wiki!
+Welcome to the Golmi wiki!
