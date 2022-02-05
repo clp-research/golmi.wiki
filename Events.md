@@ -1,4 +1,4 @@
-### client --> server
+# client --> server
 
 | event name | source/trigger | data [optional] | action |
 |---|---|---|---|
@@ -21,7 +21,7 @@
 | grip | client | params: {"id": str \[, "loop": bool\]} | Start continuously gripping or grip once with the specified gripper (see [Actions](https://github.com/clp-research/golmi/wiki/Actions)). |
 | stop_grip | client | params: {"id": str} | Stop continuous gripping of the specified gripper. |
 
-### server --> client
+# server --> client
 
 | event name | source/trigger | data | details / possible actions |
 |---|---|---|---|
